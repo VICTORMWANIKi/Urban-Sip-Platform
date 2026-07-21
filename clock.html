@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital Clock - Display current time in multiple time zones">
+    <title>Digital Clock - Multiple Time Zones</title>
+    <link rel="stylesheet" href="clock-styles.css">
+</head>
+<body>
+    <div class="clock-container">
+        <header class="clock-header">
+            <h1>Global Time Zone Clock</h1>
+            <p>View current time across different time zones</p>
+        </header>
+
+        <div class="controls-section">
+            <button id="add-timezone-btn" class="btn-add">+ Add Time Zone</button>
+            <div class="timezone-selector" id="timezone-selector" style="display: none;">
+                <select id="timezone-select">
+                    <option value="">Select a time zone...</option>
+                    <option value="America/New_York">New York (EST/EDT)</option>
+                    <option value="America/Chicago">Chicago (CST/CDT)</option>
+                    <option value="America/Denver">Denver (MST/MDT)</option>
+                    <option value="America/Los_Angeles">Los Angeles (PST/PDT)</option>
+                    <option value="America/Anchorage">Anchorage (AKST/AKDT)</option>
+                    <option value="Pacific/Honolulu">Honolulu (HST)</option>
+                    <option value="Europe/London">London (GMT/BST)</option>
+                    <option value="Europe/Paris">Paris (CET/CEST)</option>
+                    <option value="Europe/Berlin">Berlin (CET/CEST)</option>
+                    <option value="Europe/Madrid">Madrid (CET/CEST)</option>
+                    <option value="Europe/Rome">Rome (CET/CEST)</option>
+                    <option value="Europe/Moscow">Moscow (MSK)</option>
+                    <option value="Africa/Cairo">Cairo (EET)</option>
+                    <option value="Africa/Johannesburg">Johannesburg (SAST)</option>
+                    <option value="Africa/Lagos">Lagos (WAT)</option>
+                    <option value="Africa/Nairobi">Nairobi (EAT)</option>
+                    <option value="Asia/Dubai">Dubai (GST)</option>
+                    <option value="Asia/Kolkata">India (IST)</option>
+                    <option value="Asia/Bangkok">Bangkok (ICT)</option>
+                    <option value="Asia/Singapore">Singapore (SGT)</option>
+                    <option value="Asia/Hong_Kong">Hong Kong (HKT)</option>
+                    <option value="Asia/Shanghai">Shanghai (CST)</option>
+                    <option value="Asia/Tokyo">Tokyo (JST)</option>
+                    <option value="Asia/Seoul">Seoul (KST)</option>
+                    <option value="Australia/Sydney">Sydney (AEDT/AEST)</option>
+                    <option value="Australia/Melbourne">Melbourne (AEDT/AEST)</option>
+                    <option value="Australia/Brisbane">Brisbane (AEST)</option>
+                    <option value="Pacific/Auckland">Auckland (NZDT/NZST)</option>
+                    <option value="Pacific/Fiji">Fiji (FJT)</option>
+                </select>
+                <button id="confirm-timezone-btn" class="btn-confirm">Add</button>
+                <button id="cancel-timezone-btn" class="btn-cancel">Cancel</button>
+            </div>
+        </div>
+
+        <div class="clocks-grid" id="clocks-grid">
+            <!-- Default clocks will be added here -->
+        </div>
+
+        <div class="info-section">
+            <p class="info-text">Click on any clock to remove it. Your selected time zones will be saved locally.</p>
+        </div>
+    </div>
+
+    <script src="clock-app.js"></script>
+</body>
+</html>
